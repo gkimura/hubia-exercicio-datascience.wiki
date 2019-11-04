@@ -1,0 +1,1 @@
+Welcome to the Avaliando_qualidade_dados_de_ocorrencia wiki!
