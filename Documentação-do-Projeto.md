@@ -49,5 +49,8 @@ No tópico 3 foi implementado o método retonaSeOcorrenciaExiste. Este método �
 Na construção do método, inicialmente foi feita a transposição da matriz de dados, a fim de varrer cada coluna. Esta aplicação não é necessária para a resolução da proposta, entretanto, para reaproveitar parte do código criado previamente optou-se por executar desta forma.
 Com os dados transpostos, foi feito uma varredura até identificar a coluna que contém as informações do nível de ameaça ("Estado de conservação"). Identificada a coluna, realizou-se sua varredura comparando cada ítem da coluna com a string passada como parâmetro. Para as amostras que correspondiam ao nível de ameaça solicitado, foi coletado sua identificação, nome e criado uma nova lista com estas informações. Por fim também foi criado uma segunda lista com a latitude e longitude das amostras filtradas para ser utilizada como parâmetro do plot do mapa no método 04.
 
+Tópico 4 - Plot do mapa
+No Tópico 4 foi implementado o método metodoPlotMap. Dentro da classe através do método do Tópico 3 há a inserção da Latitude, Longitude e Onde foi coletado os registros. Com posse dessa informação, é adicionado ao mapa as marcações de acordo com a variável que armazena essas informações georreferenciais. O método retorna o mapa, assim, ao chamar o método, ele constroi o mapa e no retorno o Jupyter exibe na caixa de saída de resultados (abaixo ao código).
+
 
 distribuicao : 1- Gabi 2-Bruna 3-Rafael 4-Daniel 5- Gabi 6- Bruna 7- Daniel 8- Rafael
