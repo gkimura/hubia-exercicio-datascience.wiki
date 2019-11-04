@@ -1,0 +1,50 @@
+## Hub de Inteligencia artificial - SENAI PR 
+## Desafio da Biodiversidade
+
+* Participantes:    
+Bruna Fortunato, Daniel , Gabriela, Rafael  
+    1. Para cada coluna identique a quantidade de linhas com dados faltantes (em alguns casos, 
+    o dado faltante é uma string vazia, em outros casos é uma string contendo algum valor do tipo: "sem informação"). 
+    Faça um método que retorna a média de dados faltantes por coluna
+        
+    2. Para cada item identifique até qual nível taxônomico a ocorrência foi identificada.
+    Seis campos definem a espécie: Filo;Classe;Ordem;Familia;Genero;Especie do mais genérico 
+    (Filo) para o mais específico (Especie), é comum que em alguns casos, o preenchimento pare em 
+    família ou genêro por exemplo.
+    def retornaNivelTaxonomicoCadaOcorrencia():
+        
+    3. Monte filtros de ocorrências por estados, nome de espécie (nome exato ou parte do nome) e 
+    categoria de ameaça, e outros filtros que julgar relevante.
+        
+    4. Crie uma funcionalidade para avaliar se a informação de longitude e latitude 
+    corresponde a informação presente na localização, para isso você pode utilizar uma 
+    biblioteca de consulta reversa de lat/log como por exemplo  
+   [Biblioteca para consulta reversa](https://opencagedata.com/tutorials/geocode-in-python)
+    
+## Descrição do Projeto
+
++ **Dados do Objeto:**
+
+    - Classe: desafioBiodiversidade():
+    - Retorno da Classe: 
+
+
+
+
++ **Metodo:**
+
+    - Biodiversidade = desafioBiodiversidade()
+
+Tópico 1 - Número de dados faltantes
+
+Para a contagem de linhas com informações faltantes por coluna, foi implementada a função “retornaMediaDadosFaltantesPorColuna”. Para isso, a quantidade de colunas da tabela de entrada foi identificada, e uma lista de igual dimensão foi gerada, inicializada com zeros. Cada posição da lista é responsável por contabilizar a quantidade de linhas faltantes da coluna correspondente. Desta forma, a função itera pelas linhas da tabela, e verifica em cada coluna, a ausência de informações, representada pela string “Sem Informações” ou string vazia. Para cada ocorrência, o contador correspondente é incrementado. Por fim, para obter a média dos dados faltantes por coluna, cada contador da lista foi dividido pela quantidade de linhas da tabela. Para a melhor visualização dos resultados, a lista foi transformada em dicionário para a utilização do Dataframe da biblioteca Pandas.
+
+Tópico 2 - Nível taxonomico
+
+Para o nível taxonomico, criou-se o metodo "retornaNivelTaxonomicoCadaOcorrencia(self)" que aplica a Tabela de dados a busca por cada string desejada a partir da linha que contem os nomes dos campos necessarios pela ordem mais especifica para mais generica. A partir da identificacao da string, aplicou-se um laco for para que fosse necessario percorrer cada amostra de dados preenchidos em suas respectivas colunas. Como condicao, considerou-se a busca por strings diferentes de "Sem informacao". Quando o campo de cada coluna apresenta valores diferentes de "Sem informacao", o dado eh armazenado e retornado ao usuario.  Quando o campo da primeira coluna encontra a string "Sem informacao", percorre-se entao sua coluna atencedente, considerando criterio de parada a condicao da string ser diferente de "Sem informacao".
+
+Tópico 3 - FIltros de ocorrencias
+
+No tópico 3 foi implementado o método retonaSeOcorrenciaExiste. Este método é responsável por filtrar o nível de ameaça das amostras. Esta função recebe como parâmetro uma string indicando o nível de ameaça que será filtrado.
+Na construção do método, inicialmente foi feita a transposição da matriz de dados, a fim de varrer cada coluna. Esta aplicação não é necessária para a resolução da proposta, entretanto, para reaproveitar parte do código criado previamente optou-se por executar desta forma.
+Com os dados transpostos, foi feito uma varredura até identificar a coluna que contém as informações do nível de ameaça ("Estado de conservação"). Identificada a coluna, realizou-se sua varredura comparando cada ítem da coluna com a string passada como parâmetro. Para as amostras que correspondiam ao nível de ameaça solicitado, foi coletado sua identificação, nome e criado uma nova lista com estas informações. Por fim também foi criado uma segunda lista com a latitude e longitude das amostras filtradas para ser utilizada como parâmetro do plot do mapa no método 04.
