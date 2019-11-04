@@ -48,3 +48,6 @@ Tópico 3 - FIltros de ocorrencias
 No tópico 3 foi implementado o método retonaSeOcorrenciaExiste. Este método é responsável por filtrar o nível de ameaça das amostras. Esta função recebe como parâmetro uma string indicando o nível de ameaça que será filtrado.
 Na construção do método, inicialmente foi feita a transposição da matriz de dados, a fim de varrer cada coluna. Esta aplicação não é necessária para a resolução da proposta, entretanto, para reaproveitar parte do código criado previamente optou-se por executar desta forma.
 Com os dados transpostos, foi feito uma varredura até identificar a coluna que contém as informações do nível de ameaça ("Estado de conservação"). Identificada a coluna, realizou-se sua varredura comparando cada ítem da coluna com a string passada como parâmetro. Para as amostras que correspondiam ao nível de ameaça solicitado, foi coletado sua identificação, nome e criado uma nova lista com estas informações. Por fim também foi criado uma segunda lista com a latitude e longitude das amostras filtradas para ser utilizada como parâmetro do plot do mapa no método 04.
+
+
+distribuicao : 1- Gabi 2-Bruna 3-Rafael 4-Daniel 5- Gabi 6- Bruna 7- Daniel 8- Rafael
