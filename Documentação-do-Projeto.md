@@ -53,4 +53,16 @@ Tópico 4 - Plot do mapa
 No Tópico 4 foi implementado o método metodoPlotMap. Dentro da classe através do método do Tópico 3 há a inserção da Latitude, Longitude e Onde foi coletado os registros. Com posse dessa informação, é adicionado ao mapa as marcações de acordo com a variável que armazena essas informações georreferenciais. O método retorna o mapa, assim, ao chamar o método, ele constroi o mapa e no retorno o Jupyter exibe na caixa de saída de resultados (abaixo ao código).
 
 
-distribuicao : 1- Gabi 2-Bruna 3-Rafael 4-Daniel 5- Gabi 6- Bruna 7- Daniel 8- Rafael
+
+
+
+
+
+Tópico 8:
+(a) - Teste do projeto de um outro grupo
+
+Para execução deste tópico, foi realizado um clone da pasta do github da equipe do Vitor (https://github.com/vitorbezerra/Avaliando_qualidade_dados_de_ocorrencia). Uma vez que a equipe criou um package do exercício, no terminal foram instaladas as dependências da solução em um ambiente e na sequência executado o código. De modo geral, as funções se diferem na sua lógica de construção, porém, alcançam resultados semelhantes. Neste grupo em particular, por se tratar de um arquivo .py desenvolvido fora do jupyter, não há o plot do mapa no tópico 04 (vale ressaltar que o plot do mapa não era obrigatório).
+
+(b) -  Criação do package
+
+Inicialmente foi criado um novo branch chamado "feat/package", a fim de evitar qualquer alteração indesejada no branch master do projeto. No branch feat/package foi criado uma nova pasta chamada BioPack, ressaltando que a bibliotexa criada receberá o nome desta pasta. Dentro da pasta BioPack, como não é possível criar um package no formato .ipynb (jupyter) foi inserido uma versão do projeto no formato .py. Também foram criado dois novos arquivos, o primeiro vazio chamado "init.py" e o segundo chamado "setup.py" contendo todas as informações do package e dependências que devem ser instaladas (para este projeto o "numpy", "pandas", "opencage" e "geopy"). Na sequência criou-se um novo ambiente, intalou o python, e dentro da pasta BioPack foi executado o comando "pip install .", instalando desta forma o novo pacote. Ainda foi verificada a instalação com o comando "pip list", certificando que o package estava presente na lista. Por fim foi criado um arquivo de teste para importar o pacote criado e executar o projeto.
