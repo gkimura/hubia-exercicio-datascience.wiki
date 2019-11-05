@@ -52,7 +52,8 @@ Com os dados transpostos, foi feito uma varredura até identificar a coluna que 
 Tópico 4 - Plot do mapa
 No Tópico 4 foi implementado o método metodoPlotMap. Dentro da classe através do método do Tópico 3 há a inserção da Latitude, Longitude e Onde foi coletado os registros. Com posse dessa informação, é adicionado ao mapa as marcações de acordo com a variável que armazena essas informações georreferenciais. O método retorna o mapa, assim, ao chamar o método, ele constroi o mapa e no retorno o Jupyter exibe na caixa de saída de resultados (abaixo ao código).
 
-
+Tópico 7 -Teste com outros dois arquivos do PortalBio
+No Tópico 7  foi baixado e adicionado na pasta os arquivos "07-PR-testeCsv.csv" e "07-SP-testeCsv.csv", sendo posteriormente nomeados na classe principal. Constanou-se que os outputs estão corretos, apresentando toda as informações e sem erros nas chamadas do método.
 
 
 
