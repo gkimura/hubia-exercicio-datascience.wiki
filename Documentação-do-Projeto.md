@@ -52,12 +52,19 @@ Com os dados transpostos, foi feito uma varredura até identificar a coluna que 
 ### Tópico 4 - Plot do mapa
 No Tópico 4 foi implementado o método metodoPlotMap. Dentro da classe através do método do Tópico 3 há a inserção da Latitude, Longitude e Onde foi coletado os registros. Com posse dessa informação, é adicionado ao mapa as marcações de acordo com a variável que armazena essas informações georreferenciais. O método retorna o mapa, assim, ao chamar o método, ele constroi o mapa e no retorno o Jupyter exibe na caixa de saída de resultados (abaixo ao código).
 
+### Tópico 5 - Avaliação dos resultados e comparação entre os 3 arquivos anteriores
+Para a avaliação e comparação dos resultados dos 3 primeiros arquivos csv, foi implementado um novo notebook. 
+
+Inicialmente, foram analisados os dados faltantes das tabelas. Para isso, foi gerado uma tabela contendo 7 colunas(Nome da coluna, quantidade de dados faltantes e média de dados faltantes de cada uma das 3 tabelas). Realizando uma busca pela DataFrame do Pandas, foi possível selecionar as colunas da tabela original que possuem mais de 90% dos seus dados ausentes, que correspondem as informações de Nome da instituição, Reino, Categoria de Ameaça e Jurisdição. Além disso, o número total de dados faltantes por tabela foi registrado (Tabela 1: 31956, Tabela 2: 3295, Tabela 3: 442128). 
+
+Em relação ao nível taxonômico, foi implementado uma função que retorna uma lista de contadores para cada nível taxonômico. A partir desta lista, foi possível observar a totalidade das informações. A tabela 2 demonstrou-se mais completa em relação às demais, com 85.23% das instâncias com todos os níveis taxonômicos informados.
+
+Utilizando o filtro de ocorrências, foi analisado o estado de conservação das espécies de cada tabela. Todas elas demonstraram regiões predominantes de espécies não ameaçadas. A tabela 2, por exemplo, representa uma região com 96.58% de espécies não ameaçadas.
+
+Por fim, foi verificado a conformidade das localizações presentes nas tabelas 1,2,3. Devido ao limite de pesquisas diárias disponibilizadas pela API do GeoCode, foram analisadas somente as 500 primeiras instâncias de cada tabela. A tabela 3 apresentou o maior número de localizações corretas, equivalente a 341 instâncias. A tabela 1 e 2 apresentaram 33 e 106 localizações corretas, respectivamente. 
+
 ### Tópico 7 -Teste com outros dois arquivos do PortalBio
 No Tópico 7  foi baixado e adicionado na pasta os arquivos "07-PR-testeCsv.csv" e "07-SP-testeCsv.csv", sendo posteriormente nomeados na classe principal. Constanou-se que os outputs estão corretos, apresentando toda as informações e sem erros nas chamadas do método.
-
-
-
-
 
 ### Tópico 8:
 * Teste do projeto de um outro grupo
